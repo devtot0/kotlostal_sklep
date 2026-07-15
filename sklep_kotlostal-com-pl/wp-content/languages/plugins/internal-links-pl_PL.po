@@ -1,0 +1,1040 @@
+# Translation of Plugins - Internal Link Juicer: SEO Auto Linker for WordPress - Stable (latest release) in Polish
+# This file is distributed under the same license as the Plugins - Internal Link Juicer: SEO Auto Linker for WordPress - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-05-29 04:24:44+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n == 1) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
+"X-Generator: GlotPress/4.0.3\n"
+"Language: pl\n"
+"Project-Id-Version: Plugins - Internal Link Juicer: SEO Auto Linker for WordPress - Stable (latest release)\n"
+
+#: backend/menupage/dashboard.php:292
+msgid "No data available in table"
+msgstr "Brak danych w tabeli"
+
+#: helper/ajax.php:220
+msgid "Target"
+msgstr "Cel"
+
+#: backend/menupage/dashboard.php:81
+msgid "Frequency"
+msgstr "Częstotliwość"
+
+#: backend/menupage/dashboard.php:80
+msgid "Word count"
+msgstr "Liczba słów"
+
+#: backend/menupage/dashboard.php:79
+msgid "Character count"
+msgstr "Liczba znaków"
+
+#: backend/menupage/dashboard.php:87
+msgid "Incoming links"
+msgstr "Linki przychodzące"
+
+#: backend/menupage/dashboard.php:283
+msgid "Incoming links to"
+msgstr "Linki przychodzące do"
+
+#: backend/menupage/dashboard.php:88
+msgid "Outgoing links"
+msgstr "Linki wychodzące"
+
+#: backend/menupage/dashboard.php:284
+msgid "Outgoing links from"
+msgstr "Linki wychodzące z"
+
+#: backend/menupage/dashboard.php:290
+msgid "Next"
+msgstr "Następny"
+
+#: backend/menupage/dashboard.php:305 helper/ajax.php:157
+msgid "Show incoming links"
+msgstr "Pokaż linki przychodzące"
+
+#: backend/menupage/dashboard.php:306 helper/ajax.php:158
+msgid "Show outgoing links"
+msgstr "Pokaż linki wychodzące"
+
+#: backend/menupage/dashboard.php:296
+msgid "Show _MENU_ entries"
+msgstr "Pokaż pozycje _MENU_"
+
+#: helper/ajax.php:186
+msgid "Show usage"
+msgstr "Pokaż użycie"
+
+#: backend/menupage/dashboard.php:291
+msgid "Previous"
+msgstr "Poprzedni"
+
+#: backend/menupage/dashboard.php:197
+msgid "Anchor text statistics"
+msgstr "Statystyki anchor text"
+
+#: backend/menupage/dashboard.php:196
+msgid "Link statistics"
+msgstr "Statystyki linków"
+
+#: backend/menupage/dashboard.php:299
+msgid "Search:"
+msgstr "Szukaj:"
+
+#: backend/menupage/dashboard.php:303
+msgid "Taxonomies"
+msgstr "Taksonomie"
+
+#: backend/menupage/dashboard.php:78 backend/menupage/dashboard.php:285
+#: helper/ajax.php:225
+msgid "Anchor text"
+msgstr "Tekst kotwicy"
+
+#: backend/menupage/dashboard.php:86 helper/ajax.php:225 helper/export.php:33
+msgid "Type"
+msgstr "Typ"
+
+#: backend/menupage/dashboard.php:301
+msgid "Filter type"
+msgstr "Typ filtra"
+
+#: backend/menupage/dashboard.php:84 helper/export.php:33
+msgid "Title"
+msgstr "Tytuł"
+
+#: helper/ajax.php:270 helper/ajax.php:302
+msgid "Upgrade to Pro and view all"
+msgstr "Uaktualnij do wersji Pro i zobacz wszystkie"
+
+#: helper/ajax.php:269
+msgid "With the free basic version you can view the first 3 links in the detail view."
+msgstr "W darmowej wersji podstawowej możesz zobaczyć pierwsze 3 linki w widoku szczegółów."
+
+#: helper/ajax.php:301
+msgid "The detail view for anchor texts is part of the Pro version."
+msgstr "Widok szczegółowy dla anchor textów jest częścią wersji Pro."
+
+#: backend/menupage/dashboard.php:304
+msgid "Custom Links"
+msgstr "Własne odnośniki"
+
+#: backend/menupage/dashboard.php:302
+msgid "Posts and Pages"
+msgstr "Wpisy i strony"
+
+#: backend/menupage/dashboard.php:293
+msgid "Showing _START_ to _END_ of _TOTAL_ entries"
+msgstr "Wyświetlanie od _START_ do _END_ z _TOTAL_ wpisów"
+
+#: backend/menupage/dashboard.php:294
+msgid "Showing 0 to 0 of 0 entries"
+msgstr "Wyświetlanie od 0 do 0 z 0 wpisów"
+
+#: helper/ajax.php:222
+msgid "Source"
+msgstr "Źródło"
+
+#: backend/menupage/dashboard.php:96 backend/menupage/dashboard.php:297
+msgid "Loading..."
+msgstr "Wczytywanie…"
+
+#: backend/menupage/dashboard.php:289
+msgid "Last"
+msgstr "Ostatnia"
+
+#: backend/menupage/dashboard.php:300
+msgid "No matching records found"
+msgstr "Nie znaleziono pasujących rekordów"
+
+#: backend/menupage/dashboard.php:288
+msgid "First"
+msgstr "Pierwsze"
+
+#: backend/menupage/dashboard.php:298
+msgid "Processing..."
+msgstr "Przetwarzanie…"
+
+#: backend/menupage/dashboard.php:286
+msgid ": activate to sort column ascending"
+msgstr ": włącz sortowanie kolumny rosnąco"
+
+#: backend/menupage/dashboard.php:287
+msgid ": activate to sort column descending"
+msgstr ": włącz sortowanie kolumny malejące"
+
+#: backend/menupage/dashboard.php:295
+msgid "(filtered from _MAX_ total entries)"
+msgstr "(odfiltrowane z _MAX_ wszystkich wpisów)"
+
+#: backend/menupage/tools.php:39
+msgid "Import / Export"
+msgstr "Import / Eksport"
+
+#: backend/menupage/tools.php:90
+msgid "Close"
+msgstr "Zamknij"
+
+#: backend/menupage/tools.php:91
+msgid "Start import"
+msgstr "Rozpocznij import"
+
+#: backend/menupage/tools.php:92
+msgid "Cancel"
+msgstr "Anuluj"
+
+#: backend/menupage/tools.php:94
+msgid "Import completed successfully."
+msgstr "Import zakończony sukcesem."
+
+#: backend/menupage/tools.php:95
+msgid "The upload exceeds the maximum allowed file size."
+msgstr "Rozmiar pliku jest zbyt duży."
+
+#: backend/menupage/tools.php:115
+msgid "Tools for data import and export"
+msgstr "Narzędzia do importu i eksportu danych"
+
+#: backend/menupage/tools.php:187
+msgid "Only valid .json files, as generated from our export, are allowed."
+msgstr "Dozwolone są tylko poprawne pliki .json, wygenerowane z naszego eksportu."
+
+#: backend/menupage/tools.php:189 backend/menupage/tools.php:203
+msgid "Upload file"
+msgstr "Prześlij plik"
+
+#: backend/menupage/tools.php:201
+msgid "The column order and format of the CSV file must correspond to the format of our export."
+msgstr "Kolejność kolumn i format pliku CSV musi być zgodny z formatem naszego eksportu."
+
+#: backend/menupage/tools.php:223 backend/menupage/tools.php:263
+msgid "Export"
+msgstr "Eksport"
+
+#: backend/menupage/tools.php:232
+msgid "With this feature all linkable content can be exported."
+msgstr "Dzięki tej funkcji można eksportować całą zawartość, którą można podlinkować."
+
+#: backend/menupage/tools.php:236
+msgid "Export empty configurations"
+msgstr "Eksportuj puste konfiguracje"
+
+#: backend/menupage/tools.php:287 backend/menupage/tools.php:331
+msgid "Types to apply import"
+msgstr "Typy do importu"
+
+#: backend/menupage/tools.php:301 backend/menupage/tools.php:340
+msgid "Sources"
+msgstr "Źródła"
+
+#: backend/menupage/tools.php:306
+msgid "Post titles"
+msgstr "Tytuły wpisów"
+
+#: backend/menupage/tools.php:291 backend/menupage/tools.php:351
+msgid "Import"
+msgstr "Import"
+
+#: backend/menupage/tools.php:344
+msgid "Term titles"
+msgstr "Wartości taksonomii"
+
+#: helper/ajax.php:431
+msgid "Nothing to import or no data for import found."
+msgstr "Nie znaleziono nic do zaimportowania."
+
+#: core/compat.php:236 core/compat.php:249
+msgid "Yoast focus keywords"
+msgstr "Słowa kluczowe Yoast"
+
+#: core/compat.php:278 core/compat.php:291
+msgid "RankMath focus keywords"
+msgstr "Słowa kluczowe RankMath"
+
+#: backend/menupage/tools.php:88
+msgid "Loading"
+msgstr "Wczytywanie"
+
+#: core/options/linkoutputinternal.php:55
+msgid "Template for the link output (keyword links)"
+msgstr "Szablon odnośników (podlinkowanych słów kluczowych)"
+
+#: core/options/whitelist.php:38
+msgid "Whitelist of post types, that should be used for linking"
+msgstr "Biała lista typów wpisów, które powinny być używana do linkowania"
+
+#: core/options/blacklist.php:47
+msgid "Posts that get configured here do not link to others automatically."
+msgstr "Wpisy, które zostały tutaj skonfigurowane nie są automatycznie linkowane z innymi."
+
+#: core/options/blacklist.php:38
+msgid "Blacklist of posts that should not be used for linking"
+msgstr "Czarna lista typów wpisów, które nie powinny być używana do linkowania"
+
+#: core/options/nolinktags.php:67
+msgid "Pro feature"
+msgstr "Funkcja pro"
+
+#: core/options/respectexistinglinks.php:66
+msgid "Prevents links to URLs that are already linked in the content"
+msgstr "Zapobiega tworzeniu linków do adresów URL, które są już dodane w treści"
+
+#: core/options/respectexistinglinks.php:66
+msgid "Do not link already manually built link targets"
+msgstr "Nie linkuj już ręcznie dodanych linków"
+
+#: core/options/respectexistinglinks.php:57
+msgid "Consideration of existing or manually created links"
+msgstr "Uwzględnienie istniejących lub utworzonych ręcznie odnośników"
+
+#: core/options/taxonomywhitelist.php:79
+msgid "All terms within the allowed taxonomies can link to other posts or terms automatically."
+msgstr "Wszystkie elementy w ramach dozwolonych taksonomii mogą automatycznie linkować do innych taksonomii."
+
+#: core/options/editorrole.php:57
+msgid "The minimum required capability to edit keywords."
+msgstr "Minimalne wymagane uprawnienia do edycji słów kluczowych."
+
+#: core/options/editorrole.php:48
+msgid "Minimum required user role for editing keywords"
+msgstr "Minimalna wymagana rola użytkownika do edycji słów kluczowych"
+
+#: core/options/indexgeneration.php:69
+msgid "Any change affecting the index automatically updates the index."
+msgstr "Dowolna zmiana wpływająca na indeks automatycznie aktualizuje go."
+
+#: core/options/indexgeneration.php:69 core/options/indexgeneration.php:91
+msgid "Automatic"
+msgstr "Automatycznie"
+
+#: core/options/indexgeneration.php:68
+msgid "manual"
+msgstr "ręcznie"
+
+#: core/options/indexgeneration.php:68
+msgid "The index is not created by the plugin (you should set up a cronjob). Read more in our"
+msgstr "Indeks nie jest tworzony przez wtyczkę (należy ustawić cronjob). Przeczytaj więcej:"
+
+#: core/options/indexgeneration.php:68 core/options/indexgeneration.php:90
+msgid "None"
+msgstr "Brak"
+
+#: core/options/indexgeneration.php:58
+msgid "Choose your preferred approach for generating the index."
+msgstr "Wybierz swoje preferowane podejście do generowania indeksu."
+
+#: core/options/indexgeneration.php:49
+msgid "Index generation mode"
+msgstr "Tryb generowania indeksu"
+
+#: backend/editor.php:415 backend/menupage/tools.php:156 helper/options.php:38
+msgid "This feature is part of the Pro version"
+msgstr "Ta funkcja jest częścią wersji Pro"
+
+#: backend/column.php:28
+msgid "Configured keywords for internal linking"
+msgstr "Skonfigurowane słowa kluczowe do wewnętrznego linkowania"
+
+#: backend/editor.php:356
+msgid "Click here to open"
+msgstr "Kliknij tutaj, aby otworzyć"
+
+#: backend/editor.php:354
+msgid "Keywords get used <strong>case insensitive</strong>"
+msgstr "Przy używaniu słów kluczowych <strong>wielkość liter nie ma znaczenia</strong>"
+
+#: backend/menupage/dashboard.php:238
+msgid "Amount of configured keywords"
+msgstr "Liczba skonfigurowanych słów kluczowych"
+
+#: backend/menupage/settings.php:223
+msgid "You are going to overwrite the existing settings in this section with the defaults."
+msgstr "Zamierzasz nadpisać istniejące ustawienia w tej sekcji ustawieniami domyślnymi."
+
+#: backend/menupage/settings.php:179 backend/menupage/tools.php:147
+msgid "Upgrade to Pro now - unlock all features"
+msgstr "Zaktualizuj teraz do wersji Pro - odblokuj wszystkie funkcje"
+
+#: backend/menupage/settings.php:46
+msgid "General"
+msgstr "Ogólne"
+
+#: core/options.php:367
+msgid "All settings related to the use of the plugin."
+msgstr "Wszystkie ustawienia związane z korzystaniem z wtyczki."
+
+#: backend/menupage/includes/sidebartrait.php:82
+msgid "Hide this information forever"
+msgstr "Ukryj te informacje na zawsze"
+
+#: core/options/nolinktags.php:47
+msgid "Content within the HTML tags that are configured here do not get used for linking."
+msgstr "Zawartość znaczników HTML, które są tutaj skonfigurowane, nie jest używana do linkowania."
+
+#: core/options/nolinktags.php:38
+msgid "Exclude HTML areas from linking"
+msgstr "Wyłączenie obszarów HTML z linkowania"
+
+#: enumeration/tagexclusion.php:65
+msgid "Sourcecode"
+msgstr "Kod źródłowy"
+
+#: enumeration/tagexclusion.php:63
+msgid "Inline quotes"
+msgstr "Cudzysłowy"
+
+#: enumeration/tagexclusion.php:61
+msgid "Italic text"
+msgstr "Kursywa"
+
+#: enumeration/tagexclusion.php:59
+msgid "Blockquotes"
+msgstr "Cytaty"
+
+#: enumeration/tagexclusion.php:57
+msgid "Unordered lists"
+msgstr "Listy nieuporządkowane"
+
+#: enumeration/tagexclusion.php:55
+msgid "Ordered lists"
+msgstr "Listy porządkowane"
+
+#: enumeration/tagexclusion.php:53
+msgid "Image captions"
+msgstr "Podpisy do obrazków"
+
+#: enumeration/tagexclusion.php:51
+msgid "Tables"
+msgstr "Tabele"
+
+#: enumeration/tagexclusion.php:49
+msgid "Div container"
+msgstr "Kontener div"
+
+#: enumeration/tagexclusion.php:47
+msgid "Strong text"
+msgstr "Pogrubiony tekst"
+
+#: enumeration/tagexclusion.php:45
+msgid "Headlines"
+msgstr "Nagłówki"
+
+#: backend/menupage/tour/pro.php:80
+msgid "Get these features (and many more) by <strong>unlocking</strong> our <strong>PRO version here</strong>"
+msgstr "Zdobądź te funkcje (i wiele innych) poprzez <strong>odblokowanie</strong> naszej <strong>wersji PRO</strong>"
+
+#: backend/menupage/dashboard.php:228
+msgid "learn how it works"
+msgstr "dowiedz się, jak to działa"
+
+#: backend/menupage/dashboard.php:228
+msgid "Start to set some keywords to your posts"
+msgstr "Rozpocznij dodając słowa kluczowe do wpisów"
+
+#: backend/menupage/includes/sidebartrait.php:98
+msgid "Unlimited possibilities by linking even from and to <strong>categories and tags</strong>."
+msgstr "Nieograniczone możliwości poprzez linkowanie nawet z i do <strong>kategorii i tagów</strong>."
+
+#: backend/menupage/includes/sidebartrait.php:98
+msgid "Activate taxonomies"
+msgstr "Włącz taksonomie"
+
+#: backend/menupage/includes/sidebartrait.php:95
+msgid "Maximize your results with the comprehensive <strong>Statistics Dashboard</strong>."
+msgstr "Zmaksymalizuj swoje wyniki dzięki obszernym <strong>statystykom</strong>."
+
+#: backend/menupage/includes/sidebartrait.php:95
+msgid "Focused optimization"
+msgstr "Skoncentrowana optymalizacja"
+
+#: backend/menupage/includes/sidebartrait.php:92
+msgid "<strong>Shortcode</strong> and <strong>settings</strong> to <strong>exclude</strong> specific areas of content <strong>from link creation</strong>."
+msgstr "<strong>Shortcode</strong> i <strong>ustawienia</strong> do <strong>wykluczania</strong> wybranych treści <strong>z tworzenia linków</strong>."
+
+#: backend/menupage/includes/sidebartrait.php:92
+msgid "Maximum control"
+msgstr "Maksymalna kontrola"
+
+#: backend/menupage/includes/sidebartrait.php:89
+msgid "More flexible linking with your own <strong>individual URLs</strong> as link targets."
+msgstr "Bardziej elastyczne linkowanie z własnymi<strong>indywidualnymi adresami URL</strong> jako odnośnikami docelowymi."
+
+#: backend/menupage/includes/sidebartrait.php:89
+msgid "Individual Links"
+msgstr "Pojedyncze linki"
+
+#: backend/menupage/includes/sidebartrait.php:86
+msgid "Achieve even more with Internal Link Juicer Pro:"
+msgstr "Osiągnij jeszcze więcej dzięki Internal Link Juicer Pro:"
+
+#: backend/menupage/includes/sidebartrait.php:84
+msgid "Activate pro version"
+msgstr "Aktywuj wersję pro"
+
+#: backend/menupage/tour/settings.php:79
+msgid "In the video, you can see how the individual settings impact linking behavior."
+msgstr "Na filmie można zobaczyć, jak poszczególne ustawienia wpływają na zachowanie linków."
+
+#: backend/menupage/tour/settings.php:77
+msgid "<strong>Lowest word count first</strong>: Phrases with the lowest word count are preferred for linking."
+msgstr "<strong>Najpierw najmniejsza liczba słów</strong>: Frazy z najmniejszą liczbą słów będą priorytetowe dla linkowania."
+
+#: backend/menupage/tour/settings.php:75
+msgid "<strong>Highest word count first</strong>: Phrases with the highest word count are preferred for linking."
+msgstr "<strong>Najpierw największa liczba słów</strong>: Frazy z największą liczbą słów będą priorytetowe dla linkowania."
+
+#: backend/menupage/tour/settings.php:73
+msgid "<strong>First configured keyword links first</strong>: Keywords are used in the order you entered them into the Keyword Editor."
+msgstr "<strong>Kolejność wpisania słów kluczowych</strong>: Priorytet słów kluczowych wg kolejności wpisania słów do edytora."
+
+#: backend/menupage/tour/settings.php:71
+msgid "There are a total of 3 different settings available:"
+msgstr "Dostępne są 3 różne ustawienia:"
+
+#: backend/menupage/tour/settings.php:69
+msgid "You can find the order settings in the Internal Link Juicer under the \"Content\" tab, just below the whitelist."
+msgstr "Ustawienia kolejności można znaleźć w zakładce \"Treść\", pod ustawieniami białej listy."
+
+#: backend/menupage/tour/settings.php:65
+msgid "Determine the order of configured keywords for linking"
+msgstr "Określ kolejność słów kluczowych do linkowania"
+
+#: backend/menupage/tour/settings.php:59
+msgid "In the video, you can see a model configuration of the whitelist and its effect on linking behavior."
+msgstr "Na filmie można zobaczyć modelową konfigurację białej listy i jej wpływ na zachowanie tworzenia odnośników."
+
+#: backend/menupage/tour/settings.php:53
+msgid "With the whitelist, you can <strong>include post and page types</strong> that you always want <strong>to be linked</strong>. This allows you to exclude complete post types from linking beyond the blacklist."
+msgstr "Za pomocą białej listy, możesz <strong>załączyć typy wpisów i stron</strong>, które chcesz, aby zawsze <strong>były linkowane</strong>. To pozwala na całkowite wykluczenie typów wpisów z linkowania poza czarną listą."
+
+#: backend/menupage/tour/settings.php:50
+msgid "Whitelist: Define content types that should always be linked"
+msgstr "Biała lista: Zdefiniuj typy zawartości, które zawsze powinny być linkowane"
+
+#: backend/menupage/tour/settings.php:44
+msgid "In the video, you can see how the blacklist is configured and what effects this setting has on the link."
+msgstr "Na filmie można zobaczyć, jak jest skonfigurowana czarna lista i jaki wpływ ma to ustawienie na odnośnik."
+
+#: backend/menupage/tour/settings.php:42
+msgid "As a result, this article will no longer display auto-generated internal links."
+msgstr "W rezultacie, ten artykuł nie będzie już wyświetlał automatycznie generowanych linków wewnętrznych."
+
+#: backend/menupage/tour/settings.php:40
+msgid "Save"
+msgstr "Zapisz"
+
+#: backend/menupage/tour/settings.php:38
+msgid "Add it by clicking on the blacklist."
+msgstr "Dodaj klikając na czarną listę."
+
+#: backend/menupage/tour/settings.php:36
+msgid "Find the desired post (or page)."
+msgstr "Znajdź wpis (lub stronę)."
+
+#: backend/menupage/tour/settings.php:32
+msgid "You can find the blacklist in the Internal Link Juicer settings under the \"Content\" tab."
+msgstr "Ustawienia czarnej listy można znaleźć w zakładce \"Treść\"."
+
+#: backend/menupage/tour/settings.php:27
+msgid "Blacklist: Exclude any content from linking"
+msgstr "Czarna lista: Wyklucz dowolne treści z linków"
+
+#: backend/menupage/tour/settings.php:23
+msgid "Brief introduction to the most important settings"
+msgstr "Krótkie wprowadzenie do najważniejszych ustawień"
+
+#: backend/menupage/tour/links.php:56
+msgid "Watch the video and you will see this feature demonstrated in depth."
+msgstr "Obejrzyj film, a zobaczysz szczegółowe przedstawienie tej funkcji."
+
+#: backend/menupage/tour/links.php:56
+msgid "Overall, you have the following options available, which cover all use cases:"
+msgstr "Dostępne są następujące opcje, które obejmują wszystkie przypadki użycia:"
+
+#: backend/menupage/tour/links.php:56
+msgid "These settings can be found in the Internal Link Juicer settings under the \"Content\" tab."
+msgstr "Te ustawienia można znaleźć w zakładce \"Treść\"."
+
+#: backend/menupage/tour/links.php:55
+msgid "Individually control link frequencies according to your needs"
+msgstr "Indywidualna kontrola częstotliwości linkowania w zależności od potrzeb"
+
+#: backend/menupage/tour/links.php:49
+msgid "The video shows you one example of how to mask the built links using JavaScript."
+msgstr "Wideo pokazuje jeden z przykładów, jak maskować linki za pomocą JavaScript."
+
+#: backend/menupage/tour/links.php:45
+msgid "You can find the link template settings within the plugin settings under the \"Links\" tab."
+msgstr "Ustawienia szablonów można znaleźć w zakładce \"Linki\" w ustawieniach wtyczki."
+
+#: backend/menupage/tour/links.php:43
+msgid "With the help of the template feature, you can <strong>change and individualize the output</strong> of internal links."
+msgstr "Za pomocą szablonów można <strong>zmieniać i indywidualizować sposób wyświetlania</strong> odnośników wewnętrznych."
+
+#: backend/menupage/tour/links.php:40
+msgid "Easily customize outputs using templates"
+msgstr "Łatwe dostosowywanie wyświetlania za pomocą szablonów"
+
+#: backend/menupage/tour/links.php:34
+msgid "The video shows an example of two different posts getting linked."
+msgstr "Wideo pokazuje przykład dwóch różnych wpisów, które zostały podlinkowane."
+
+#: backend/menupage/tour/links.php:30
+msgid "As soon as you save keywords for your content, the internal links are activated."
+msgstr "Gdy tylko zapiszesz słowa kluczowe dla swojej zawartości, aktywowane są odnośniki wewnętrzne."
+
+#: backend/menupage/tour/links.php:27
+msgid "Auto-generate link outputs"
+msgstr "Automatyczne generowanie linków"
+
+#: backend/menupage/tour/links.php:23
+msgid "Learn how to influence the linking behavior"
+msgstr "Dowiedz się, jak ustawić zachowanie linkowania"
+
+#: backend/menupage/tour/editor.php:71
+msgid "In the video, you can see an example of how to configure gaps."
+msgstr "W wideo można zobaczyć przykład, jak skonfigurować luki."
+
+#: backend/menupage/tour/editor.php:67
+msgid "<strong>\"Maximum\" Type</strong>: A phrase is linked if there are at least 3 or more words between the adjacent words."
+msgstr "<strong>Typ \"maksymalny\"</strong>: Fraza jest linkowana, jeżeli pomiędzy sąsiednimi słowami znajdują się co najmniej 3 lub więcej słów."
+
+#: backend/menupage/tour/editor.php:66
+msgid "<strong>\"Exact\" Type</strong>:  A phrase is linked if there are exactly 3 words between the adjacent words."
+msgstr "<strong>Typ \"dokładny\"</strong>:  Fraza jest linkowana, jeśli pomiędzy sąsiednimi słowami znajdują się dokładnie 3 słowa."
+
+#: backend/menupage/tour/editor.php:65
+msgid "<strong>\"Minimal\" Type</strong>: A phrase is linked if there are one to three words between the adjacent words."
+msgstr "<strong>Typ \"minimalny\"</strong>: Fraza jest linkowana, jeśli pomiędzy sąsiednimi słowami znajduje się od jednego do trzech słów."
+
+#: backend/menupage/tour/editor.php:62
+msgid "The gap feature can be activated by clicking on the link in the Keyword Editor (below the input field)."
+msgstr "Funkcję luki można aktywować klikając na link w edytorze słów kluczowych (poniżej pola wprowadzania danych)."
+
+#: backend/menupage/tour/editor.php:55
+msgid "Create smart links with the gap feature"
+msgstr "Tworzenie inteligentnych odnośników za pomocą funkcji luki"
+
+#: backend/menupage/tour/editor.php:49
+msgid "The video shows an example of how to assign a keyword to a post."
+msgstr "Wideo przedstawia przykładowy sposób przypisania słowa kluczowego do wpisu."
+
+#: backend/menupage/tour/editor.php:45
+msgid "Add your desired keyword to the appropriate input field and confirm using the Enter key (or by clicking the button)."
+msgstr "Dodaj słowo kluczowe do odpowiedniego pola i potwierdź przyciskiem Enter (lub klikając przycisk)."
+
+#: backend/menupage/tour/editor.php:43
+msgid "With the help of the Keyword Editor, you can <strong>assign keywords to a post</strong>, which it will then use for internal links."
+msgstr "Za pomocą edytora możesz <strong>przypisać słowa kluczowe do wpisu</strong>, które zostaną wykorzystane do odnośników wewnętrznych."
+
+#: backend/menupage/tour/editor.php:40
+msgid "Add keywords to your content"
+msgstr "Dodawanie słów kluczowych do treści"
+
+#: backend/menupage/tour/editor.php:34
+msgid "In the video, we'll show you how to get to the Keyword Editor of a post or page."
+msgstr "W wideo pokażemy, jak dostać się do edytora słów kluczowych postu lub strony."
+
+#: backend/menupage/tour/editor.php:32
+msgid "You can find the Keyword Editor anytime you edit content (whether pages or posts). It’s located on the <strong>right-hand sidebar</strong> within the editor window."
+msgstr "Edytor słów kluczowych można znaleźć w dowolnym momencie edycji treści (zarówno stron jak i wpisów). Znajduje się on w <strong>prawym panelu bocznym</strong> w oknie edytora."
+
+#: backend/menupage/tour/editor.php:27
+msgid "Find the Keyword Editor"
+msgstr "Położenie edytora słów kluczowych"
+
+#: backend/menupage/tour/editor.php:23
+msgid "Begin with setting up keywords for your posts and pages"
+msgstr "Zacznij od ustawienia słów kluczowych dla swoich wpisów i stron"
+
+#: backend/menupage/tour/intro.php:28
+msgid "Start the tour through the plugin"
+msgstr "Rozpocznij samouczek wtyczki"
+
+#: backend/menupage/tour/pro.php:62
+msgid "The video shows you everything you need to know about the Statistics Dashboard."
+msgstr "Wideo pokazuje wszystko, co musisz wiedzieć o panelu statystyk."
+
+#: backend/menupage/tour/pro.php:56
+msgid "Optimize links to the max with extensive statistical insight"
+msgstr "Optymalizacja odnośników dzięki statystykom"
+
+#: backend/menupage/tour/pro.php:46
+msgid "In our Pro version, you will not only set links for posts and pages, but also <strong>taxonomies such as categories and tags</strong>. This gives you even more flexibility when creating internal links."
+msgstr "W wersji Pro, nie tylko ustawisz linki do wpisów i stron, ale także <strong>taksonomie, takie jak kategorie i tagi</strong>. Daje to jeszcze większą elastyczność przy tworzeniu linków wewnętrznych."
+
+#: backend/menupage/tour/pro.php:43
+msgid "Automatically link categories and tags for even wider coverage"
+msgstr "Automatyczne linkowanie kategorii i tagów dla jeszcze większego zasięgu"
+
+#: backend/menupage/tour/pro.php:37
+msgid "In the video, you see one example of linking to an external Wikipedia article."
+msgstr "Na wideo znajduje się przykład odnośnika do zewnętrznego artykułu w Wikipedii."
+
+#: backend/menupage/tour/pro.php:33
+msgid "Settings for this feature can be found in the Internal Link Juicer menu under \"Custom Links”, where you can list current links and create new individual links in no time."
+msgstr "Te ustawienia można znaleźć w zakładce \"Własne linki\", gdzie możesz wyświetlić listę odnośników i utworzyć nowe."
+
+#: backend/menupage/tour/pro.php:28
+msgid "Enjoy maximum freedom with custom links"
+msgstr "Maksymalna swoboda dzięki własnym linkom"
+
+#: backend/menupage/tour.php:214
+msgid "Previous page"
+msgstr "Poprzednia strona"
+
+#: backend/menupage/tour.php:202
+msgid "Back to dashboard"
+msgstr "Powrót do kokpitu"
+
+#: backend/menupage/tour.php:202
+msgid "Skip interactive tour"
+msgstr "Pomiń interaktywny samouczek"
+
+#: backend/menupage/tour.php:201
+msgid "Next page"
+msgstr "Następna strona"
+
+#: backend/menupage/tour.php:201
+msgid "Finish tutorial"
+msgstr "Zakończ samouczek"
+
+#: backend/menupage/tour.php:201
+msgid "Start the tutorial now"
+msgstr "Rozpocznij samouczek"
+
+#: backend/menupage/tour.php:183
+msgid "Interactive tutorial"
+msgstr "Interaktywny samouczek"
+
+#: backend/menupage/tour.php:67
+msgid "Advanced linking with pro version"
+msgstr "Zaawansowane linkowanie z wersją pro"
+
+#: backend/menupage/tour.php:62
+msgid "Discover the most important settings"
+msgstr "Odkryj najważniejsze ustawienia"
+
+#: backend/menupage/tour.php:57
+msgid "Adjust the link behavior"
+msgstr "Dostosuj zachowanie odnośników"
+
+#: backend/menupage/dashboard.php:308 backend/menupage/dashboard.php:345
+#: helper/ajax.php:155
+msgid "Open"
+msgstr "Otwórz"
+
+#: backend/menupage/dashboard.php:307 backend/menupage/dashboard.php:344
+#: helper/ajax.php:154
+msgid "Edit"
+msgstr "Edytuj"
+
+#: backend/menupage/dashboard.php:324
+msgid "Page"
+msgstr "Strona"
+
+#: backend/menupage/dashboard.php:177
+msgid "Get help through our forum"
+msgstr "Uzyskaj pomoc za pośrednictwem naszego forum"
+
+#: backend/menupage/dashboard.php:177
+msgid "Request support"
+msgstr "Poproś o pomoc"
+
+#: backend/menupage/dashboard.php:173
+msgid "A quick guided tutorial"
+msgstr "Szybki samouczek"
+
+#: backend/menupage/tour.php:79
+msgid "Interactive Tour"
+msgstr "Interaktywny samouczek"
+
+#: backend/menupage/dashboard.php:169
+msgid "Learn how to use the plugin"
+msgstr "Dowiedz się, jak korzystać z wtyczki"
+
+#: backend/menupage/dashboard.php:121
+msgid "Installed version"
+msgstr "Zainstalowana wersja"
+
+#: backend/menupage/dashboard.php:89 backend/menupage/dashboard.php:324
+msgid "Action"
+msgstr "Działanie"
+
+#: enumeration/keywordorder.php:44
+msgid "Lowest word count gets linked first"
+msgstr "Najmniejsza liczba słów zostaje linkowana jako pierwsza"
+
+#: enumeration/keywordorder.php:42
+msgid "Highest word count gets linked first"
+msgstr "Największa liczba słów zostaje linkowana jako pierwsza"
+
+#: enumeration/keywordorder.php:40
+msgid "First configured keyword gets linked first"
+msgstr "Słowa kluczowe są linkowane wg kolejności w edytorze"
+
+#: core/options/keywordorder.php:47
+msgid "Set the order of how your set keywords get used for building links."
+msgstr "Ustaw kolejność, w jakiej słowa kluczowe będą używane do budowania linków."
+
+#: core/options/keywordorder.php:38
+msgid "Order for configured keywords while linking"
+msgstr "Kolejność słów kluczowych do linkowania"
+
+#: backend/editor.php:365
+msgid "Maximum amount of keywords within the gap."
+msgstr "Maksymalna ilość słów kluczowych w obrębie luki."
+
+#: backend/menupage/includes/sidebartrait.php:43
+msgid "Give us your review"
+msgstr "Napisz recenzję"
+
+#: backend/menupage/includes/sidebartrait.php:56
+msgid "Get in touch with us"
+msgstr "Pozostań z nami w kontakcie"
+
+#: backend/menupage/includes/sidebartrait.php:32
+msgid "Support us"
+msgstr "Wspieraj nas"
+
+#: backend/editor.php:128 backend/menupage/includes/postboxtrait.php:36
+#: helper/help.php:54 helper/help.php:69
+msgid "Get help"
+msgstr "Uzyskaj pomoc"
+
+#. Plugin Name of the plugin
+#: wp-internal-linkjuicer.php backend/menupage/tour.php:182
+#: templates/notices/thanks-for-using-main-dash.php:9
+msgid "Internal Link Juicer"
+msgstr "Internal Link Juicer"
+
+#. Description of the plugin
+#: wp-internal-linkjuicer.php
+msgid "A performant solution for high class internal linkbuilding automation."
+msgstr "Wydajne rozwiązanie do automatyzacji budowy wewnętrznych odnośników."
+
+#: core/options/internalnofollow.php:47
+msgid "Sets the <code>rel=\"nofollow\"</code> attribute for keyword links (<strong>not recommended</strong>)."
+msgstr "Ustawia atrybut <code>rel=\"nofollow\"</code> dla odnośników do słów kluczowych<strong> (nie zalecane</strong>)."
+
+#: core/options/internalnofollow.php:38
+msgid "NoFollow for internal keyword links"
+msgstr "NoFollow dla wewnętrznych odnośników"
+
+#: core/options/linkoutputinternal.php:90
+msgid "You can use the placeholders <code>{{url}}</code> for the target and <code>{{anchor}}</code> for the generated anchor text."
+msgstr "Można użyć symboli zastępczych <code>{{url}}</code> dla odnośnika oraz <code>{{anchor}}</code> dla wygenerowanego tekstu."
+
+#: core/options/linkoutputinternal.php:64
+msgid "Markup for the output of generated internal links."
+msgstr "Kod do wyświetlania wygenerowanych linków."
+
+#: core/options/linkoutputcustom.php:57
+msgid "Template for the link output (custom links)"
+msgstr "Szablon odnośników (własne linki)"
+
+#: core/options/multiplekeywords.php:48
+msgid "Deactivates all other restrictions"
+msgstr "Dezaktywuje wszystkie inne ograniczenia"
+
+#: core/options/multiplekeywords.php:48
+msgid "Allows posts and keywords to get linked as often as possible."
+msgstr "Pozwala linkować wpisy i słowa kluczowe tak często, jak to możliwe."
+
+#: core/options/multiplekeywords.php:39
+msgid "Link as often as possible"
+msgstr "Linkuj tak często, jak to możliwe"
+
+#: core/options/linkspertarget.php:40
+msgid "Maximum frequency of how often a post gets linked within another one"
+msgstr "Maksymalna częstotliwość, z jaką wpis jest linkowany w innym wpisie"
+
+#: core/options/linksperpage.php:49 core/options/linkspertarget.php:49
+msgid "For an unlimited number of links, set this value to <code>0</code> ."
+msgstr "Dla nieograniczonej liczby linków, ustaw tę wartość na <code>0</code> ."
+
+#: core/options/linksperpage.php:40
+msgid "Maximum amount of links per post"
+msgstr "Maksymalna liczba linków na wpis"
+
+#: core/options/whitelist.php:47
+msgid "All posts within the allowed post types can link to other posts automatically."
+msgstr "Wszystkie wpisy w ramach dozwolonych typów mogą automatycznie linkować do innych wpisów."
+
+#: core/options/taxonomywhitelist.php:70
+msgid "Whitelist of taxonomies, that should be used for linking"
+msgstr "Biała lista taksonomii, która powinna być używana do linkowania"
+
+#: core/options/termblacklist.php:79
+msgid "Terms that get configured here do not link to others automatically."
+msgstr "Taksonomie, które zostały tutaj skonfigurowane nie są automatycznie linkowane z innymi."
+
+#: core/options/termblacklist.php:70
+msgid "Blacklist of terms that should not be used for linking"
+msgstr "Czarna lista fraz, które nie powinny być używane do linkowania"
+
+#: core/options.php:375
+msgid "Setting options for the output of the generated links."
+msgstr "Opcje ustawień wyświetlania wygenerowanych odnośników."
+
+#: core/options.php:371
+msgid "Configure how the plugin should behave regarding the internal linking."
+msgstr "Skonfiguruj sposób działania wewnętrznego linkowania we wtyczce."
+
+#: backend/menupage/settings.php:62
+msgid "Links"
+msgstr "Odnośniki"
+
+#: backend/menupage/settings.php:54
+msgid "Content"
+msgstr "Treść"
+
+#: backend/menupage/settings.php:94
+msgid "Searching…"
+msgstr "Szukanie…"
+
+#: backend/menupage/settings.php:91
+msgid "Minimum characters to start search"
+msgstr "Minimalna liczba znaków do rozpoczęcia wyszukiwania"
+
+#: backend/menupage/settings.php:41 backend/menupage/settings.php:160
+#: core/app.php:733
+msgid "Settings"
+msgstr "Ustawienia"
+
+#: backend/menupage/dashboard.php:324 backend/menupage/dashboard.php:363
+msgid "Count"
+msgstr "Liczba"
+
+#: backend/menupage/dashboard.php:239 helper/batchinfo.php:153
+msgid "at"
+msgstr "w"
+
+#: backend/menupage/dashboard.php:239
+msgid "Last built"
+msgstr "Ostatnio zbudowany"
+
+#: backend/menupage/dashboard.php:237
+msgid "Amount of links in the index"
+msgstr "Liczba linków w indeksie"
+
+#: backend/menupage/settings.php:90
+msgid "The results could not be loaded."
+msgstr "Nie udało się wczytać wyników."
+
+#: backend/menupage/settings.php:93
+msgid "No results found"
+msgstr "Niczego nie znaleziono"
+
+#: backend/menupage/settings.php:92
+msgid "Loading more results…"
+msgstr "Wczytywanie kolejnych wyników…"
+
+#: backend/menupage/dashboard.php:227
+msgid "Index has no entries yet"
+msgstr "Indeks nie ma jeszcze wpisów"
+
+#: backend/menupage/dashboard.php:132
+msgid "Linkindex info"
+msgstr "Informacje o indeksie linków"
+
+#: backend/menupage/dashboard.php:126
+msgid "Plugin related"
+msgstr "Związane z wtyczką"
+
+#: backend/menupage/dashboard.php:37 backend/menupage/dashboard.php:117
+msgid "Dashboard"
+msgstr "Kokpit"
+
+#: backend/editor.php:379
+msgid "Minimum keyword gap:"
+msgstr "Minimalna luka słów kluczowych:"
+
+#: backend/editor.php:378
+msgid "Maximum keyword gap:"
+msgstr "Maksymalna luka słów kluczowych:"
+
+#: backend/editor.php:377
+msgid "Exact keyword gap:"
+msgstr "Dokładna luka w słowach kluczowych:"
+
+#: backend/editor.php:376
+msgid "No keywords configured."
+msgstr "Nie skonfigurowano żadnych słów kluczowych."
+
+#: backend/editor.php:375
+msgid "Multiple consecutive placeholders are not allowed."
+msgstr "Wiele tekstów zastępczych nie jest dozwolone."
+
+#: backend/editor.php:374
+msgid "Length of given keyword not valid."
+msgstr "Długość danego słowa kluczowego jest nieprawidłowa."
+
+#: backend/editor.php:373
+msgid "No keyword defined."
+msgstr "Nie zdefiniowano żadnego słowa kluczowego."
+
+#: backend/editor.php:372
+msgid "This keyword already exists."
+msgstr "To słowo kluczowe już istnieje."
+
+#: backend/editor.php:371 backend/menupage/dashboard.php:85
+msgid "Configured keywords"
+msgstr "Skonfigurowane słowa kluczowe"
+
+#: backend/editor.php:370
+msgid "Insert gaps between keywords"
+msgstr "Wstawianie luk pomiędzy słowami kluczowymi"
+
+#: backend/editor.php:364
+msgid "Exact amount of keywords within the gap."
+msgstr "Dokładna liczba słów kluczowych w obrębie luki."
+
+#: backend/editor.php:362
+msgid "Maximum"
+msgstr "Maksimum"
+
+#: backend/editor.php:361
+msgid "Exact"
+msgstr "Dokładnie"
+
+#: backend/editor.php:360
+msgid "Minimum"
+msgstr "Minimum"
+
+#: backend/editor.php:359
+msgid "Gap type"
+msgstr "Rodzaj luki"
+
+#: backend/editor.php:358
+msgid "Add gap"
+msgstr "Dodaj lukę"
+
+#: backend/editor.php:357
+msgid "Keyword gaps"
+msgstr "Luki w słowach kluczowych"
+
+#: backend/editor.php:355
+msgid "Separate multiple keywords by commas"
+msgstr "Oddziel słowa kluczowe przecinkami"
+
+#: backend/editor.php:353 backend/menupage/dashboard.php:363
+msgid "Keyword"
+msgstr "Słowo kluczowe"
+
+#: backend/editor.php:352
+msgid "Add Keyword"
+msgstr "Dodaj słowo kluczowe"
+
+#: backend/editor.php:79
+msgid "The keywords"
+msgstr "Słowa kluczowe"
+
+#: backend/menupage/dashboard.php:139
+msgid "Statistics"
+msgstr "Statystyka"
+
+#: backend/adminmenu.php:48 backend/adminmenu.php:49 backend/editor.php:53
+msgid "Internal Links"
+msgstr "Odnośniki wewnętrzne"

@@ -1,0 +1,483 @@
+# Translation of Plugins - Table of Contents Plus - Stable (latest release) in Polish
+# This file is distributed under the same license as the Plugins - Table of Contents Plus - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-11-12 17:25:10+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n == 1) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
+"X-Generator: GlotPress/4.0.3\n"
+"Language: pl\n"
+"Project-Id-Version: Plugins - Table of Contents Plus - Stable (latest release)\n"
+
+#. Author URI of the plugin
+#: toc.php
+msgid "https://aioseo.com"
+msgstr "https://aioseo.com"
+
+#. Author of the plugin
+#: toc.php
+msgid "All in One SEO Team"
+msgstr "Zespół All in One SEO"
+
+#: includes/class-toc-plus.php:1122
+msgid "Allow the table of contents to be included in the output of REST API requests."
+msgstr "Zezwól na uwzględnienie spisu treści w wynikach żądań REST API."
+
+#: includes/class-toc-plus.php:1121
+msgid "Include in REST requests"
+msgstr "Dołącz do żądań REST"
+
+#: includes/class-toc-plus.php:1195
+msgid "Uses h6 to display <em>This is an awesome listing</em> on a page listing excluding pages with IDs 1 and 15"
+msgstr "Używa h6 do wyświetlania <em>To jest niesamowita lista</em> na liście stron wykluczającej strony o identyfikatorach 1 i 15"
+
+#. Description of the plugin
+#: toc.php
+msgid "A powerful yet user friendly plugin that automatically creates a table of contents. Can also output a sitemap listing all pages and categories."
+msgstr "Potężna, a zarazem przyjazna dla użytkownika wtyczka, która automatycznie tworzy spis treści. Może również wygenerować mapę witryny z listą wszystkich stron i kategorii."
+
+#. Plugin Name of the plugin
+#: toc.php
+msgid "Table of Contents Plus"
+msgstr "Spis treści Plus"
+
+#: includes/class-toc-widget.php:119
+msgid "For the following content types:"
+msgstr "Dla następujących typów treści:"
+
+#: includes/class-toc-widget.php:115
+msgid "Show the table of contents only in the sidebar"
+msgstr "Pokaż spis treści tylko na pasku bocznym"
+
+#: includes/class-toc-widget.php:9
+msgid "Display the table of contents in the sidebar with this widget"
+msgstr "Wyświetlaj spis treści w pasku bocznym z tego widgetu"
+
+#: includes/class-toc-plus.php:1204
+msgid "Update Options"
+msgstr "Opcje aktualizacji"
+
+#: includes/class-toc-plus.php:1194
+msgid "hides the heading from a category listing"
+msgstr "ukrywa nagłówki z listy kategorii"
+
+#: includes/class-toc-plus.php:1192
+msgid "Examples"
+msgstr "Przykłady"
+
+#. translators: %s is the following HTML code <code>[sitemap_categories]</code>
+#: includes/class-toc-plus.php:1191
+msgid "lets you print out a listing of only pages. Similarly %s can be used to print out a category listing. They both can accept a number of attributes so visit the help tab for more information."
+msgstr "pozwala prezentować tylko listę stron. Podobnie %s można prezentować listę kategorii. Mogą przyjąć różne atrybuty więc odwiedź zakładkę pomocy, aby uzyskać więcej informacji."
+
+#: includes/class-toc-plus.php:1187
+msgid "Advanced usage"
+msgstr "Opcje zaawansowane"
+
+#: includes/class-toc-plus.php:1181
+msgid "Eg: Categories, Category List"
+msgstr "Np.: Kategoria, lista kategorii"
+
+#: includes/class-toc-plus.php:1179
+msgid "Categories label"
+msgstr "Etykieta kategorii"
+
+#: includes/class-toc-plus.php:1175
+msgid "Eg: Pages, Page List"
+msgstr "Np.: Strony, Lista stron"
+
+#: includes/class-toc-plus.php:1173
+msgid "Pages label"
+msgstr "Etykieta stron"
+
+#. translators: the full line is supposed to read - Use [h1-h6 drop down list]
+#. to print out the titles
+#: includes/class-toc-plus.php:1169
+msgid "to print out the titles"
+msgstr "do wywołania tytułów"
+
+#. translators: the full line is supposed to read - Use [1-6 drop down list] to
+#. print out the titles
+#: includes/class-toc-plus.php:1156
+msgid "Use"
+msgstr "Użyj"
+
+#: includes/class-toc-plus.php:1153
+msgid "Heading type"
+msgstr "Typ nagłówka"
+
+#: includes/class-toc-plus.php:1149
+msgid "Show category listing"
+msgstr "Pokaż listę kategorii"
+
+#: includes/class-toc-plus.php:1145
+msgid "Show page listing"
+msgstr "v"
+
+#. translators: %s is HTML code for <code>[sitemap]</code>
+#: includes/class-toc-plus.php:1141
+msgid "At its simplest, placing %s into a page will automatically create a sitemap of all pages and categories. This also works in a text widget."
+msgstr "Najprostszej, wprowadzanie %s na stronę automatycznie tworzy mapę strony wszystkich stron i kategorii. Działa to również w widgecie tekstowym."
+
+#. translators: advanced usage, %s is HTML code for <code>[toc]</code>
+#: includes/class-toc-plus.php:1131
+msgid "If you would like to fully customise the position of the table of contents, you can use the %s shortcode by placing it at the desired position of your post, page or custom post type. This method allows you to generate the table of contents despite having auto insertion disabled for its content type. Please visit the help tab for further information about this shortcode."
+msgstr "Jeśli chcesz, aby w pełni dostosować pozycję spisu treści, można użyć %s shortcode poprzez umieszczenie go w żądanym położeniu wpisu, na stronie lub niestandardowego typie wpisu. Metoda ta pozwala na generowanie spisu treści mimo iż wprowadzenie jej auto wstawianie jest wyłączone dla typu zawartości. Zapraszamy do odwiedzenia zakładki pomocy dla dalszych informacji na temat shortcode."
+
+#: includes/class-toc-plus.php:1128
+msgid "Usage"
+msgstr "Postępuj"
+
+#. translators: example anchor prefixes when no ascii characters match
+#: includes/class-toc-plus.php:1117
+msgid "Eg: i, toc_index, index, _"
+msgstr "Np: i, toc_index, index, _"
+
+#: includes/class-toc-plus.php:1114
+msgid "This option normally applies to content written in character sets other than ASCII."
+msgstr "Opcję tą stosuje się zwykle do treści napisanych w zestawie znaków innych niż ASCII."
+
+#: includes/class-toc-plus.php:1113
+msgid "Anchor targets are restricted to alphanumeric characters as per HTML specification (see readme for more detail). The default anchor prefix will be used when no characters qualify. When left blank, a number will be used instead."
+msgstr "Cele zakotwiczenia są ograniczone do znaków alfanumerycznych zgodnie ze specyfikacją HTML (patrz README dla uzyskania szczegółów). Prefix kotwicy domyślnie zostanie użyta, gdy nie ma żadnych zakwalifikowanych znaków. Gdy puste pole, numer zostanie również użyty."
+
+#: includes/class-toc-plus.php:1110
+msgid "Default anchor prefix"
+msgstr "Domyślny prefix zakotwiczenia"
+
+#. translators: example of URL path restrictions
+#: includes/class-toc-plus.php:1106
+msgid "Eg: /wiki/, /corporate/annual-reports/"
+msgstr "Np: /wiki/, /zespołowy/roczny-raport/"
+
+#: includes/class-toc-plus.php:1103
+msgid "Restrict automatic generation of the table of contents to pages that match the required path. This path is from the root of your site and always begins with a forward slash."
+msgstr "Ograniczyć generowanie spisu treści do stron z pasującą wymaganą ścieżką. Ta ścieżka jest zakorzeniona z witryny i zawsze rozpoczyna się ukośnikiem."
+
+#: includes/class-toc-plus.php:1100
+msgid "Restrict path"
+msgstr "Ogranicz ścieżkę"
+
+#: includes/class-toc-plus.php:1096
+msgid "If you have a consistent menu across the top of your site, you can adjust the top offset to stop the headings from appearing underneath the top menu. A setting of 30 accommodates the WordPress admin bar. This setting appears after you have enabled smooth scrolling from above."
+msgstr "Jeśli masz stałe menu w górnej części witryny, można wyregulować górne punkty zatrzymując  wyświetlanie nagłówków pod górnym menu.Ustawienie 30 miejsce na paseku administratora WordPress. To ustawienie pojawia się po włączeniu płynnego przewijania z góry."
+
+#: includes/class-toc-plus.php:1093
+msgid "Smooth scroll top offset"
+msgstr "Gładkie przewijania najwyższej punktu"
+
+#: includes/class-toc-plus.php:1088
+msgid "<code>Apple Tree|Oranges|Yellow Bananas</code> ignore headings that are exactly \"Apple Tree\", \"Oranges\" or \"Yellow Bananas\""
+msgstr "<code> Jabłoń | Pomarańcze | Żółte banany </code> ignoruj nagłówki, które przmią dokładnie \"Jabłoń\", \"Pomarańcze\" lub \"Żółte banany\""
+
+#: includes/class-toc-plus.php:1087
+msgid "<code>*Fruit Diet*</code> ignore headings with \"Fruit Diet\" somewhere in the heading"
+msgstr "<code>*Dieta owocowa*</code> ignoruj nagłówki z \"Fruit Diet\" gdzieś w ich treści"
+
+#: includes/class-toc-plus.php:1086
+msgid "<code>Fruit*</code> ignore headings starting with \"Fruit\""
+msgstr "<code> Owoc * </code> ignoruj nagłówki zaczynające się od \"Owoce\""
+
+#: includes/class-toc-plus.php:1084
+msgid "Specify headings to be excluded from appearing in the table of contents. Separate multiple headings with a pipe <code>|</code>. Use an asterisk <code>*</code> as a wildcard to match other text. Note that this is not case sensitive. Some examples:"
+msgstr "Określone pozycje mają być wyłączone z pojawiających się w spisie treści. Poszczególne pozycje przedziel kreską <code> | </ code>. Użyj gwiazdki <code> * </ code> jako wieloznaczny pasujące do innego tekstu. Zauważ, że to nie rozróżniana wielkości liter. Oto kilka przykładów:"
+
+#: includes/class-toc-plus.php:1081
+msgid "Exclude headings"
+msgstr "Wyklucz nagłówki"
+
+#: includes/class-toc-plus.php:1075
+msgid "heading "
+msgstr "nagłówek"
+
+#: includes/class-toc-plus.php:1068
+msgid "Include the following heading levels. Deselecting a heading will exclude it."
+msgstr "Obejmuje następujące poziomy nagłówków. Odznaczenie nagłówka będzie go wykluczać."
+
+#: includes/class-toc-plus.php:1066
+msgid "Heading levels"
+msgstr "Poziomu nagłówków"
+
+#: includes/class-toc-plus.php:1063
+msgid "If your theme includes background images for unordered list elements, enable this to support them"
+msgstr "Jeśli Twój motywu zawiera obrazy tła dla nieuporządkowanych elementów listy, umożliwia to ich wsparcie."
+
+#: includes/class-toc-plus.php:1062
+msgid "Preserve theme bullets"
+msgstr "Zachowaj przyciski motywu"
+
+#: includes/class-toc-plus.php:1059
+msgid "Prevent the loading of this plugin's CSS styles. When selected, the appearance options from above will also be ignored."
+msgstr "Zapobiegaj ładowaniu stylów CSS tej wtyczki. Po wybraniu opcji wygląd od góry będą również ignorowane."
+
+#: includes/class-toc-plus.php:1058
+msgid "Exclude CSS file"
+msgstr "Wyklucz plik CSS"
+
+#: includes/class-toc-plus.php:1055
+msgid "Show the table of contents for qualifying items on the homepage"
+msgstr "Pokaż spis treści do zakwalifikowania elementów na stronie głównej"
+
+#: includes/class-toc-plus.php:1054
+msgid "Include homepage"
+msgstr "Uwzględnij stronę główną"
+
+#: includes/class-toc-plus.php:1051
+msgid "Use - rather than _ in anchors"
+msgstr "Użyj - zamiast _ w zakotwiczeniach"
+
+#: includes/class-toc-plus.php:1050
+msgid "Hyphenate"
+msgstr "Dzielenie wyrazów"
+
+#: includes/class-toc-plus.php:1047
+msgid "Ensure anchors are in lowercase"
+msgstr "Zapewnić małymi literami odniesienia"
+
+#: includes/class-toc-plus.php:1046
+msgid "Lowercase"
+msgstr "Minuskuły"
+
+#: includes/class-toc-plus.php:1042
+msgid "Power options"
+msgstr "Opcje wydajności"
+
+#: includes/class-toc-plus.php:1040 includes/class-toc-plus.php:1187
+msgid "show"
+msgstr "pokaż"
+
+#: includes/class-toc-plus.php:1040
+msgid "Advanced"
+msgstr "Zaawansowane"
+
+#. translators: %s translates to <code>#</code>
+#: includes/class-toc-plus.php:1033
+msgid "Leaving the value as %s will inherit your theme's styles"
+msgstr "Pozostawienie wartość jako %s dziedziczą swój temat w stylu"
+
+#: includes/class-toc-plus.php:1008
+msgid "Links (visited)"
+msgstr "Linki (odwiedzone)"
+
+#: includes/class-toc-plus.php:1003
+msgid "Links (hover)"
+msgstr "Linki (aktywowane)"
+
+#: includes/class-toc-plus.php:998
+msgid "Links"
+msgstr "Odnośniki"
+
+#: includes/class-toc-plus.php:993 includes/class-toc-widget.php:109
+msgid "Title"
+msgstr "Tytuł"
+
+#: includes/class-toc-plus.php:988
+msgid "Border"
+msgstr "Obramowanie"
+
+#: includes/class-toc-plus.php:983
+msgid "Background"
+msgstr "Tło"
+
+#: includes/class-toc-plus.php:955
+msgid "Custom"
+msgstr "Własne"
+
+#: includes/class-toc-plus.php:950
+msgid "Transparent"
+msgstr "Przeźroczysty"
+
+#: includes/class-toc-plus.php:945
+msgid "Black"
+msgstr "Czarny"
+
+#: includes/class-toc-plus.php:940
+msgid "White"
+msgstr "Biały"
+
+#: includes/class-toc-plus.php:935
+msgid "Light blue"
+msgstr "Jasnoniebieski"
+
+#: includes/class-toc-plus.php:930
+msgid "Grey (default)"
+msgstr "Szary (domyśnie)"
+
+#. translators: appearance / colour / look and feel options
+#: includes/class-toc-plus.php:923
+msgid "Presentation"
+msgstr "Przedstawienie"
+
+#: includes/class-toc-plus.php:910
+msgid "Font size"
+msgstr "Wielkość liter"
+
+#: includes/class-toc-plus.php:905
+msgid "Right"
+msgstr "Do prawej"
+
+#: includes/class-toc-plus.php:904
+msgid "Left"
+msgstr "Do lewej"
+
+#: includes/class-toc-plus.php:903
+msgid "None (default)"
+msgstr "Brak (ustawienie domyślne)"
+
+#: includes/class-toc-plus.php:900
+msgid "Wrapping"
+msgstr "Zawijanie"
+
+#. translators: ignore %s as it's some HTML label tags
+#: includes/class-toc-plus.php:889
+msgid "Please enter a number and %s select its units, eg: 100px, 10em"
+msgstr "Proszę wpisać numer i %s wybierz swoje jednostki, np.: 100px, 10em"
+
+#: includes/class-toc-plus.php:883
+msgid "User defined"
+msgstr "Zdefiniowane przez użytkownika"
+
+#. translators: other width
+#: includes/class-toc-plus.php:882
+msgid "Other"
+msgstr "Inne"
+
+#: includes/class-toc-plus.php:872
+msgid "Auto (default)"
+msgstr "Automatycznie (domyślnie)"
+
+#: includes/class-toc-plus.php:871
+msgid "Relative"
+msgstr "Względny"
+
+#: includes/class-toc-plus.php:860
+msgid "Fixed width"
+msgstr "Stałą szerokość"
+
+#: includes/class-toc-plus.php:857
+msgid "Width"
+msgstr "Szerokość"
+
+#: includes/class-toc-plus.php:853
+msgid "Appearance"
+msgstr "Wygląd"
+
+#: includes/class-toc-plus.php:848
+msgid "Scroll rather than jump to the anchor link"
+msgstr "Raczej przewijać niż przejść do linku odnośnika"
+
+#: includes/class-toc-plus.php:847
+msgid "Enable smooth scroll effect"
+msgstr "Włącz efekt płynnego przewijania"
+
+#: includes/class-toc-plus.php:843
+msgid "Number list items"
+msgstr "Liczba elementów listy"
+
+#: includes/class-toc-plus.php:839
+msgid "Show hierarchy"
+msgstr "Pokaż hierarchię"
+
+#: includes/class-toc-plus.php:833
+msgid "Hide the table of contents initially"
+msgstr "Na początku ukryj spis treści"
+
+#. translators: example text to display when you want to collapse the table of
+#. contents
+#: includes/class-toc-plus.php:829
+msgid "Eg: hide"
+msgstr "Np.: schowaj"
+
+#: includes/class-toc-plus.php:825
+msgid "Hide text"
+msgstr "Schowaj tekst"
+
+#. translators: example text to display when you want to expand the table of
+#. contents
+#: includes/class-toc-plus.php:822
+msgid "Eg: show"
+msgstr "Np.: pokaż"
+
+#: includes/class-toc-plus.php:818
+msgid "Show text"
+msgstr "Pokaż tekst"
+
+#: includes/class-toc-plus.php:813
+msgid "Allow the user to toggle the visibility of the table of contents"
+msgstr "Pozwalają użytkownikowi przełączać widoczność tabeli ze spisem treści"
+
+#: includes/class-toc-plus.php:811
+msgid "Eg: Contents, Table of Contents, Page Contents"
+msgstr "Np.: treści, spisu treści, zawartości strony"
+
+#: includes/class-toc-plus.php:808
+msgid "Show title on top of the table of contents"
+msgstr "Pokaż tytuł nad tabelą z zawartością"
+
+#. translators: this is the title of the table of contents
+#: includes/class-toc-plus.php:806
+msgid "Heading text"
+msgstr "Tekst nagłówka"
+
+#: includes/class-toc-plus.php:790
+msgid "Auto insert for the following content types"
+msgstr "Automatyczne wstawianie dla następujących rodzajów treści"
+
+#. translators: text follows drop down list of numbers
+#: includes/class-toc-plus.php:785
+msgid "or more headings are present"
+msgstr "lub występuje więcej nagłówków"
+
+#: includes/class-toc-plus.php:770
+msgid "Show when"
+msgstr "Pokaż po"
+
+#: includes/class-toc-plus.php:765
+msgid "Bottom"
+msgstr "Na dole"
+
+#: includes/class-toc-plus.php:764
+msgid "Top"
+msgstr "Na górze"
+
+#: includes/class-toc-plus.php:763
+msgid "After first heading"
+msgstr "Po pierwszym nagłówku"
+
+#: includes/class-toc-plus.php:762
+msgid "Before first heading (default)"
+msgstr "Przed pierwszym nagłówkiem(domyślnie)"
+
+#: includes/class-toc-plus.php:759
+msgid "Position"
+msgstr "Pozycja"
+
+#: includes/class-toc-plus.php:751
+msgid "Help"
+msgstr "Pomoc"
+
+#: includes/class-toc-plus.php:750
+msgid "Sitemap"
+msgstr "Mapa witryny"
+
+#: includes/class-toc-plus.php:749
+msgid "Main Options"
+msgstr "Opcje główne"
+
+#: includes/class-toc-plus.php:736
+msgid "Save failed."
+msgstr "Nie udało się zapisać."
+
+#: includes/class-toc-plus.php:734
+msgid "Options saved."
+msgstr "Ustawienia zostały zapisane."
+
+#: includes/class-toc-plus.php:512 includes/class-toc-plus.php:513
+msgid "TOC"
+msgstr "TOC"
+
+#: includes/class-toc-plus.php:148
+msgid "Settings"
+msgstr "Ustawienia"

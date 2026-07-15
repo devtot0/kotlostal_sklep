@@ -1,0 +1,185 @@
+body:not(.et_pb_pagebuilder_layout) .abfd_et_pb_row, .et_pb_pagebuilder_layout .et_pb_column {
+	width: 100%;
+}
+
+.abfd-preview-area {
+	max-width: 1000px;
+}
+
+#et-boc {
+	z-index: 2;
+}
+
+.abfd-container-divi {
+	z-index: 1;
+}
+
+.abfd-container-divi .et_pb_column {
+	float: none;
+}
+
+.abfd-container {
+	width: auto;
+	padding: 20px;
+	background-color: #fff;
+	border: 1px solid #e2e2e2;
+	color: #3a3a3a;
+}
+
+.wp-admin .abfd-container {
+	margin: 10px 0;
+}
+
+.abfd-container .abfd-details {
+	width: 100%;
+}
+
+.abfd-container .abfd-social-networks {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(22px, 1fr));
+	gap: 14px;
+}
+
+.abfd-container .abfd-social-networks span {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.abfd-container .abfd-social-networks .icon {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.abfd-container .abfd-social-networks a,
+.abfd-container .abfd-photograph-link {
+	text-decoration: none;
+	border: none;
+}
+
+.abfd-container .abfd-social-networks>span.et-social-icon~br {
+	display: none;
+}
+
+@media (min-width: 768px) {
+	.abfd-container {
+		display: flex;
+	}
+}
+
+.abfd-social-network-icon {
+	font-size: 22px;
+}
+
+.abfd-container .et-social-icon span {
+	display: none;
+}
+
+.abfd-container:not(:first-child) {
+	margin-top: 40px;
+}
+
+.abfd-container:not(:last-child) {
+	margin-bottom: 40px;
+}
+
+.abfd-container .abfd-photograph {
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-position: center;
+	width: 100px;
+	height: 100px;
+}
+
+@media (min-width: 768px) {
+	.abfd-container .abfd-photograph {
+		flex-shrink: 0;
+		margin: 0 20px 0 0;
+	}
+}
+
+@media (max-width: 767px) {
+	.abfd-container .abfd-photograph {
+		margin: 0 0 20px 0;
+		text-align: center;
+	}
+}
+
+.abfd-container .abfd-photograph img {
+	max-width: 96px;
+}
+
+.abfd-container .abfd-name {
+	font-weight: bold;
+}
+
+.abfd-container .abfd-name a {
+	text-decoration: none;
+	font-weight: bold;
+}
+
+.abfd-container .abfd-name:not(:last-child) {
+	margin: 0 0 20px 0;
+}
+
+.abfd-container .abfd-biography:not(:last-child) {
+	margin: 0 0 20px 0;
+}
+
+.abfd-container .abfd-social-networks a {
+	font-size: 18px;
+	line-height: 18px;
+}
+
+.abfd-container .abfd-social-networks a:hover {
+	color: #666;
+}
+
+.abfd-container .abdf-author-box-bottom {
+	margin-top: 20px;
+}
+
+.wp-admin .abfd-container .abfd-name,
+.wp-admin .abfd-container .abfd-name a,
+.wp-admin .abfd-container .abfd-biography p {
+	font-size: 14px;
+}
+
+/* Custom SVG icons */
+.fa-svg {
+	display: inline-block;
+	background-color: currentColor;
+	width: 1em;
+	height: 1em;
+	font-size: 22px;
+}
+
+.fa-theorg {
+	-webkit-mask: url('data:image/svg+xml;utf8,<svg id="Icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 604 604"><path class="cls-1" d="M473.24,248.95h-85.62c-23.64,0-42.82-19.2-42.82-42.81v-49.72h-85.62v49.72c0,23.61-19.17,42.81-42.82,42.81h-85.63c-23.64,0-42.81,19.15-42.81,42.81v128.46h85.62v-87.3h85.63v-83.97h85.62v83.97h85.63v87.3h85.63v-128.46c0-23.65-19.18-42.81-42.83-42.81Z"/></svg>') no-repeat center center;
+	mask: url('data:image/svg+xml;utf8,<svg id="Icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 604 604"><path class="cls-1" d="M473.24,248.95h-85.62c-23.64,0-42.82-19.2-42.82-42.81v-49.72h-85.62v49.72c0,23.61-19.17,42.81-42.82,42.81h-85.63c-23.64,0-42.81,19.15-42.81,42.81v128.46h85.62v-87.3h85.63v-83.97h85.62v83.97h85.63v87.3h85.63v-128.46c0-23.65-19.18-42.81-42.83-42.81Z"/></svg>') no-repeat center center;
+	background-color: currentColor;
+}
+
+.fa-substack {
+	-webkit-mask: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M22.539 8.242H1.46V5.406h21.08v2.836zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM22.54 0H1.46v2.836h21.08V0z"/></svg>') no-repeat center center;
+	mask: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M22.539 8.242H1.46V5.406h21.08v2.836zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM22.54 0H1.46v2.836h21.08V0z"/></svg>') no-repeat center center;
+	background-color: currentColor;
+	width: 0.8em;
+	height: 0.8em;
+}
+
+/* Profile page SVG icon alignment */
+.form-table .fa-svg {
+	vertical-align: middle;
+	position: relative;
+	top: -1px;
+}
+
+/* Select2 dropdown SVG icon alignment */
+.select2-results__option .fa-svg {
+	vertical-align: middle;
+	position: relative;
+	top: -1px;
+}
+

@@ -1,0 +1,76 @@
+/*
+
+    The following CSS codes are created by the YellowPencil plugin.
+    https://yellowpencil.waspthemes.com/
+
+
+    T A B L E   O F   C O N T E N T S
+    ........................................................................
+
+    01. "Serwis" Page
+    02. "Producent kotłów grzewczych" Page
+
+*/
+
+
+
+/*-----------------------------------------------*/
+/*  "Serwis" Page                                */
+/*-----------------------------------------------*/
+body.page-id-200351 .wd-page-wrapper .main-page-wrapper{
+	background-size:contain;
+	-webkit-transform:translatex(0px) translatey(0px);	-ms-transform:translatex(0px) translatey(0px);	transform:translatex(0px) translatey(0px);
+	font-size:22px;
+	display:inline-block;
+}
+
+body.page-id-200351 #main-content .support-problems h1{
+	font-size:79px;
+}
+
+body.page-id-200351 #main-content .wpb_text_column p{
+	font-size:22px;
+	direction:ltr;
+	letter-spacing:0px;
+}
+
+body.page-id-200351 .vc_custom_1496932335926 .wpb_wrapper h1{
+	font-size:50px;
+}
+
+body.page-id-200351 .vc_custom_1496932331302 .wd-text-block strong{
+	font-size:50px;
+}
+
+body.page-id-200351 .vc_custom_1496932331302 .wd-text-block p strong{
+	display:none;
+}
+
+body.page-id-200351 .vc_custom_1496932335926 .wpb_wrapper h2{
+	font-size:70px;
+}
+
+body.page-id-200351 .wd-page-wrapper{
+	-webkit-transform:translatex(0px) translatey(0px);	-ms-transform:translatex(0px) translatey(0px);	transform:translatex(0px) translatey(0px);
+	position:static;
+	min-height:731px;
+}
+
+body.page-id-200351 #main-content{
+	padding-top:42px;
+	-webkit-transform:translatex(688px) translatey(0px);	-ms-transform:translatex(688px) translatey(0px);	transform:translatex(688px) translatey(0px);
+}
+
+body.page-id-200351 .wd-page-wrapper .main-page-wrapper .page-title{
+	padding-top:52px;
+	-webkit-transform:translatex(688px) translatey(0px);	-ms-transform:translatex(688px) translatey(0px);	transform:translatex(688px) translatey(0px);
+}
+
+
+
+/*-----------------------------------------------*/
+/*  "Producent kotłów grzewczych" Page         */
+/*-----------------------------------------------*/
+body.page-id-4642 .elements-grid .price bdi{
+	font-size:0px;
+}

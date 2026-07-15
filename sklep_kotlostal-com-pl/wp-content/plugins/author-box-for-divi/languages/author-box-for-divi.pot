@@ -1,0 +1,457 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Author Box WP Lens\n"
+"POT-Creation-Date: 2026-05-04 12:57+0100\n"
+"PO-Revision-Date: 2024-05-24 15:12+0100\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"X-Generator: Poedit 3.9\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-Flags-xgettext: --add-comments=translators:\n"
+"X-Poedit-WPHeader: index.php\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: "
+"__;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.min.js\n"
+
+#. Plugin Name of the plugin/theme
+#: index.php:110 templates/user_page.php:2
+msgid "Author Box WP Lens"
+msgstr ""
+
+#: index.php:115 index.php:116 index.php:135
+msgid "Settings"
+msgstr ""
+
+#: index.php:123 index.php:124 index.php:138 index.php:151
+msgid "Upgrade to Pro"
+msgstr ""
+
+#: index.php:150
+msgid ""
+"Author Box WP Lens is a free plugin. For more features and customization "
+"options, check out the Pro version."
+msgstr ""
+
+#: index.php:170
+#, php-format
+msgid ""
+"Do you enjoy using the Author Box WP Lens plugin? A %s5-star rating on "
+"WordPress.org%s would be great!"
+msgstr ""
+
+#: index.php:271
+msgid "Settings Saved."
+msgstr ""
+
+#: templates/settings.php:21 templates/settings.php:126
+#: templates/settings.php:172 templates/settings.php:247
+#: templates/settings.php:268 templates/settings.php:289
+#: templates/settings.php:309 templates/settings.php:329
+#: templates/settings.php:376 templates/settings.php:409
+#: templates/settings.php:435 templates/settings.php:458
+#: templates/settings.php:475 templates/settings.php:497
+#: templates/settings.php:523 templates/settings.php:548
+#: templates/settings.php:567 templates/settings.php:634
+msgid "Pro"
+msgstr ""
+
+#: templates/settings.php:25
+msgid ""
+"You can use the following shortcode to display the author box in your "
+"posts, pages, or custom post types:"
+msgstr ""
+
+#: templates/settings.php:28
+msgid "Display the author box for the current post author"
+msgstr ""
+
+#: templates/settings.php:31
+msgid "Display the author box for the user with id 123"
+msgstr ""
+
+#: templates/settings.php:34
+msgid "Display the author box for the user with username \"john-doe\""
+msgstr ""
+
+#: templates/settings.php:41
+msgid "General"
+msgstr ""
+
+#: templates/settings.php:44
+msgid "Styling"
+msgstr ""
+
+#: templates/settings.php:47 templates/settings.php:192
+msgid "License"
+msgstr ""
+
+#: templates/settings.php:58
+msgid "Name Prefix"
+msgstr ""
+
+#: templates/settings.php:66
+msgid "Disable On"
+msgstr ""
+
+#: templates/settings.php:89
+msgid "Select the Post Types to disable the author box on."
+msgstr ""
+
+#: templates/settings.php:96
+msgid "Exclude Categories"
+msgstr ""
+
+#: templates/settings.php:117
+msgid "Select the category you want to disable the author box on."
+msgstr ""
+
+#: templates/settings.php:130
+msgid "Author Box Position"
+msgstr ""
+
+#: templates/settings.php:138
+msgid "Top of Content"
+msgstr ""
+
+#: templates/settings.php:141
+msgid "Bottom of Content"
+msgstr ""
+
+#: templates/settings.php:147
+msgid "Upgrade to Pro to unlock this feature."
+msgstr ""
+
+#: templates/settings.php:151
+msgid "Select where you want the author box to appear."
+msgstr ""
+
+#: templates/settings.php:158
+msgid "Open Links in new Tab"
+msgstr ""
+
+#: templates/settings.php:163
+msgid "Check this box if you wants author box links to open in new tab"
+msgstr ""
+
+#: templates/settings.php:176
+msgid "Link Attributes"
+msgstr ""
+
+#: templates/settings.php:182
+msgid "No follow"
+msgstr ""
+
+#: templates/settings.php:183
+msgid "No opener"
+msgstr ""
+
+#: templates/settings.php:184
+msgid "No referrer"
+msgstr ""
+
+#: templates/settings.php:185
+msgid "Sponsored"
+msgstr ""
+
+#: templates/settings.php:186
+msgid "UGC"
+msgstr ""
+
+#: templates/settings.php:187
+msgid "Alternate"
+msgstr ""
+
+#: templates/settings.php:188
+msgid "Author"
+msgstr ""
+
+#: templates/settings.php:189
+msgid "Bookmark"
+msgstr ""
+
+#: templates/settings.php:190
+msgid "External"
+msgstr ""
+
+#: templates/settings.php:191
+msgid "Help"
+msgstr ""
+
+#: templates/settings.php:193
+msgid "Next"
+msgstr ""
+
+#: templates/settings.php:194
+msgid "Prev"
+msgstr ""
+
+#: templates/settings.php:195
+msgid "Search"
+msgstr ""
+
+#: templates/settings.php:196
+msgid "Tag"
+msgstr ""
+
+#: templates/settings.php:199
+msgid "Select the link attributes you want to add to the author box links."
+msgstr ""
+
+#: templates/settings.php:206
+msgid "Add email icon"
+msgstr ""
+
+#: templates/settings.php:212
+msgid "Check this box if you want to add email icon"
+msgstr ""
+
+#: templates/settings.php:219
+msgid "Add website icon"
+msgstr ""
+
+#: templates/settings.php:225
+msgid "Check this box if you want to add website icon"
+msgstr ""
+
+#: templates/settings.php:232
+msgid "Hyperlink to author page"
+msgstr ""
+
+#: templates/settings.php:238
+msgid "Check this box if you want hyperlink to author page"
+msgstr ""
+
+#: templates/settings.php:251
+msgid "Custom Profile Picture Link"
+msgstr ""
+
+#: templates/settings.php:259
+msgid ""
+"Enter a custom URL for the profile picture link. Leave empty to use the "
+"default author page link or disable linking."
+msgstr ""
+
+#: templates/settings.php:272
+msgid "Custom Author Name Link"
+msgstr ""
+
+#: templates/settings.php:280
+msgid ""
+"Enter a custom URL for the author name link. Leave empty to use the "
+"default author page link or disable linking."
+msgstr ""
+
+#: templates/settings.php:293
+msgid "Enable multiple authors"
+msgstr ""
+
+#: templates/settings.php:300
+msgid "Check this box if you want to enable multiple authors"
+msgstr ""
+
+#: templates/settings.php:313
+msgid "Enable guest authors"
+msgstr ""
+
+#: templates/settings.php:320
+msgid "Check this box if you want to enable guest authors"
+msgstr ""
+
+#: templates/settings.php:333
+msgid "Enable Author Posts page link"
+msgstr ""
+
+#: templates/settings.php:340
+msgid "Check this box if you want to enable the Author Posts page link"
+msgstr ""
+
+#: templates/settings.php:348 templates/settings.php:612
+msgid "Save Settings"
+msgstr ""
+
+#: templates/settings.php:354
+msgid "BOX SETTINGS"
+msgstr ""
+
+#: templates/settings.php:357
+msgid "Background Color"
+msgstr ""
+
+#: templates/settings.php:366
+msgid "Border Color"
+msgstr ""
+
+#: templates/settings.php:380
+msgid "Border Size"
+msgstr ""
+
+#: templates/settings.php:391
+msgid "Border Radius"
+msgstr ""
+
+#: templates/settings.php:398
+msgid "To disable border radius, set this to 0 or leave it blank."
+msgstr ""
+
+#: templates/settings.php:403
+msgid "PROFILE PICTURE SETTINGS"
+msgstr ""
+
+#: templates/settings.php:413
+msgid "Profile picture position"
+msgstr ""
+
+#: templates/settings.php:420
+msgid "Left"
+msgstr ""
+
+#: templates/settings.php:423
+msgid "Center"
+msgstr ""
+
+#: templates/settings.php:426
+msgid "Right"
+msgstr ""
+
+#: templates/settings.php:439
+msgid "Profile picture shape"
+msgstr ""
+
+#: templates/settings.php:446 templates/settings.php:581
+msgid "Square"
+msgstr ""
+
+#: templates/settings.php:449 templates/settings.php:584
+msgid "Circle"
+msgstr ""
+
+#: templates/settings.php:462
+msgid "Profile picture border color"
+msgstr ""
+
+#: templates/settings.php:479
+msgid "Profile picture border"
+msgstr ""
+
+#: templates/settings.php:486
+msgid "To disable profile picture border, set this to 0 or leave it blank."
+msgstr ""
+
+#: templates/settings.php:491
+msgid "TEXT SETTINGS"
+msgstr ""
+
+#: templates/settings.php:501
+msgid "Text Font"
+msgstr ""
+
+#: templates/settings.php:508
+msgid "Default"
+msgstr ""
+
+#: templates/settings.php:527
+msgid "Text Size"
+msgstr ""
+
+#: templates/settings.php:538
+msgid "Text Color"
+msgstr ""
+
+#: templates/settings.php:552
+msgid "Hyperlink color"
+msgstr ""
+
+#: templates/settings.php:561
+msgid "SOCIAL ICONS SETTINGS"
+msgstr ""
+
+#: templates/settings.php:571
+msgid "Social Icon Shape"
+msgstr ""
+
+#: templates/settings.php:578
+msgid "Icon only"
+msgstr ""
+
+#: templates/settings.php:591
+msgid "Icon Color"
+msgstr ""
+
+#: templates/settings.php:598
+msgid "Social Icon as original Color"
+msgstr ""
+
+#: templates/settings.php:604
+msgid "Check this box if you want Social Icon as original Color"
+msgstr ""
+
+#: templates/settings.php:623
+msgid "Enter your license key. Your license key can be found in your"
+msgstr ""
+
+#: templates/settings.php:624
+msgid "Membership Account"
+msgstr ""
+
+#: templates/settings.php:638
+msgid "License Key"
+msgstr ""
+
+#: templates/settings.php:651
+msgid "License key is valid."
+msgstr ""
+
+#: templates/settings.php:661
+msgid "Validate Key"
+msgstr ""
+
+#: templates/settings.php:665
+msgid "Reload to see changes"
+msgstr ""
+
+#: templates/user_page.php:7
+msgid "Do you want to disable this for this author?"
+msgstr ""
+
+#: templates/user_page.php:20
+msgid "Photograph"
+msgstr ""
+
+#: templates/user_page.php:26 templates/user_page.php:152
+msgid "Media"
+msgstr ""
+
+#: templates/user_page.php:33
+msgid "Add Social Network"
+msgstr ""
+
+#: templates/user_page.php:38
+msgid "Select a social network"
+msgstr ""
+
+#: templates/user_page.php:154
+msgid "Use this image"
+msgstr ""
+
+#. Plugin URI of the plugin/theme
+msgid "https://wordpress.org/plugins/author-box-for-divi/"
+msgstr ""
+
+#. Description of the plugin/theme
+msgid "A plugin which provides an author box for your WordPress blog."
+msgstr ""
+
+#. Author of the plugin/theme
+msgid "Netrr"
+msgstr ""
+
+#. Author URI of the plugin/theme
+msgid "https://netrr.com"
+msgstr ""
